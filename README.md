@@ -1,4 +1,22 @@
-# Separ (سپر)
+<div align="center">
+
+<img src="docs/images/icon.png" width="112" alt="Separ icon">
+
+# Separ · سپر
+
+تغییر DNS مک با یک دکمه
+
+Change your Mac's DNS with one button
+
+**[دانلود · Download](https://github.com/Saber88607/Separ/releases/latest)** &nbsp;|&nbsp; [فارسی](#فارسی) &nbsp;|&nbsp; [English](#english)
+
+<img src="docs/images/screenshot-fa.png" alt="برنامهٔ سپر به فارسی: انتخاب سرور، روشن، و حالت تیره">
+
+<img src="docs/images/screenshot-en.png" alt="Separ in English: picking a server, turned on, and dark mode">
+
+</div>
+
+## فارسی
 
 <div dir="rtl">
 
@@ -8,9 +26,9 @@
 - سرعت پاسخ هر سرور با یک پرس‌وجوی `example.com` هنگام باز شدن پنجره سنجیده می‌شود.
 - زبان برنامه فارسی یا انگلیسی است و از داخل پنجره یا منوی نوار بالا عوض می‌شود.
 - سرور دلخواه خودتان را هم می‌توانید اضافه کنید:
-  - IP معمولی: `1.1.1.1`
-  - DoH: ‏`https://9.9.9.9/dns-query`
-  - DoT: ‏`tls://94.140.14.14`
+  - آدرس IP معمولی: `1.1.1.1`
+  - آدرس DoH: `https://9.9.9.9/dns-query`
+  - آدرس DoT: `tls://94.140.14.14`
 - با «غیرفعال کردن»، تنظیمات قبلی هر اتصال برمی‌گردد.
 - با بستن پنجره، برنامه در نوار بالا می‌ماند؛ با خروج (Quit)، DNS قبلی سیستم خودکار برمی‌گردد.
 - اگر در این فاصله DNS اتصالی را دستی عوض کرده باشید، برنامه به آن دست نمی‌زند.
