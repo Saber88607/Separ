@@ -1,0 +1,25 @@
+name: Release
+on:
+  push:
+    tags: ["v*"]
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: macos-15
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check that the tag matches the app version
+        run: grep -q "<string>${GITHUB_REF_NAME#v}</string>" scripts/build-app.sh
+      - run: swift test
+      - run: ./scripts/build-app.sh --arch arm64 --arch x86_64
+      - name: Package and publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          codesign --verify --strict build/Separ.app
+          lipo -archs build/Separ.app/Contents/MacOS/Separ
+          ditto -c -k --keepParent build/Separ.app Separ.zip
+          shasum -a 256 Separ.zip | tee Separ.zip.sha256
+          gh release create "$GITHUB_REF_NAME" Separ.zip Separ.zip.sha256 --title "Separ ${GITHUB_REF_NAME#v}" --notes-file docs/release-notes.md

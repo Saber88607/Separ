@@ -1,13 +1,14 @@
 #!/bin/bash
-# Builds build/Separ.app, signed for local use.
+# Builds build/Separ.app with an ad-hoc signature. Extra arguments go to swift build,
+# e.g. --arch arm64 --arch x86_64 for a universal app (needs full Xcode).
 set -euo pipefail
 cd "$(dirname "$0")/.."
-swift build -c release --product SeparApp
+swift build -c release --product SeparApp "$@"
 app=build/Separ.app
 rm -rf "$app"
 mkdir -p "$app/Contents/MacOS" "$app/Contents/Resources"
 cp Resources/AppIcon.icns "$app/Contents/Resources/"
-cp "$(swift build -c release --show-bin-path)/SeparApp" "$app/Contents/MacOS/Separ"
+cp "$(swift build -c release --show-bin-path "$@")/SeparApp" "$app/Contents/MacOS/Separ"
 cat > "$app/Contents/Info.plist" <<'PLIST'
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">

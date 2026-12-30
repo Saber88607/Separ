@@ -13,6 +13,10 @@
 - با بستن پنجره، برنامه در نوار بالا می‌ماند؛ با خروج (Quit)، DNS قبلی سیستم خودکار برمی‌گردد.
 - اگر در این فاصله DNS اتصالی را دستی عوض کرده باشید، برنامه به آن دست نمی‌زند.
 
+## دانلود
+
+[آخرین نسخه را از اینجا بگیرید](https://github.com/Saber88607/Separ/releases/latest) و `Separ.app` را به پوشهٔ Applications ببرید. برنامه نزد اپل تأیید نشده است؛ بار اول باید یک بار بازش کنید و بعد در System Settings ← Privacy & Security گزینهٔ **Open Anyway** را بزنید.
+
 ## ساخت
 
 به Command Line Tools اپل نیاز دارد.
@@ -43,5 +47,7 @@ MIT
 ## English
 
 Separ is a small open-source DNS switcher for macOS 13 and later. Pick a server and press the power button, in the window or from the menu bar. It accepts plain IPs, DoH (`https://…`) and DoT (`tls://…`). Closing the window keeps it in the menu bar; quitting restores your previous DNS. Switch between Persian and English from the globe button or the menu bar menu.
+
+[Download the latest release](https://github.com/Saber88607/Separ/releases/latest). It is not notarized by Apple: open it once, then choose **Open Anyway** in System Settings → Privacy & Security.
 
 Build with `./scripts/build-app.sh`, test with `swift test` (it never changes your network settings). MIT licensed.
