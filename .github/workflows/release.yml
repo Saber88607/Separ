@@ -20,6 +20,6 @@ jobs:
         run: |
           codesign --verify --strict build/Separ.app
           lipo -archs build/Separ.app/Contents/MacOS/Separ
-          ditto -c -k --keepParent build/Separ.app Separ.zip
-          shasum -a 256 Separ.zip | tee Separ.zip.sha256
-          gh release create "$GITHUB_REF_NAME" Separ.zip Separ.zip.sha256 --title "Separ ${GITHUB_REF_NAME#v}" --notes-file docs/release-notes.md
+          ./scripts/make-dmg.sh
+          cd build && shasum -a 256 Separ.dmg | tee Separ.dmg.sha256 && cd ..
+          gh release create "$GITHUB_REF_NAME" build/Separ.dmg build/Separ.dmg.sha256 --title "Separ ${GITHUB_REF_NAME#v}" --notes-file docs/release-notes.md

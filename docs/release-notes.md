@@ -1,15 +1,29 @@
-نسخهٔ آزمایشی اولیه. برای مک‌های Apple silicon و Intel با macOS 13 به بالا.
+<div dir="rtl">
 
-**نصب:** `Separ.zip` را دانلود و باز کنید و `Separ.app` را به پوشهٔ Applications ببرید.
+نسخهٔ آزمایشی اولیه، برای مک‌های Apple silicon و Intel با macOS 13 به بالا.
 
-**بار اول:** این برنامه نزد اپل تأیید (notarize) نشده و مک جلوی باز شدنش را می‌گیرد. یک بار بازش کنید و پیام را ببندید، بعد در System Settings ← Privacy & Security گزینهٔ **Open Anyway** را بزنید. فقط اگر به این کد اعتماد دارید این کار را بکنید.
+**نصب:** فایل `Separ.dmg` را دانلود و باز کنید و آیکن Separ را روی پوشهٔ Applications بکشید.
+
+**بار اول:** این برنامه نزد اپل تأیید نشده و مک جلوی باز شدنش را می‌گیرد.
+
+1. برنامه را از پوشهٔ Applications یک بار باز کنید و پیام را ببندید.
+2. در تنظیمات مک، بخش Privacy & Security را باز کنید.
+3. گزینهٔ **Open Anyway** را بزنید.
+
+فقط اگر به این کد اعتماد دارید این کار را بکنید.
+
+</div>
 
 ---
 
 Early test release, for Apple silicon and Intel Macs on macOS 13 or later.
 
-**Install:** download and open `Separ.zip`, then move `Separ.app` to Applications.
+**Install:** download and open `Separ.dmg`, then drag Separ onto the Applications folder.
 
-**First launch:** the app is not notarized by Apple, so macOS blocks it. Open it once and dismiss the message, then choose **Open Anyway** in System Settings → Privacy & Security. Only do this if you trust the code.
+**First launch:** the app is not notarized by Apple, so macOS blocks it.
 
-Built from this repository's source by GitHub Actions.
+1. Open Separ once from Applications and dismiss the message.
+2. In System Settings, open Privacy & Security.
+3. Choose **Open Anyway**.
+
+Only do this if you trust the code. Built from this repository's source by GitHub Actions.

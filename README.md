@@ -1,5 +1,7 @@
 # Separ (سپر)
 
+<div dir="rtl">
+
 یک برنامهٔ ساده و متن‌باز برای تغییر DNS در مک (macOS 13 به بالا).
 
 - یک سرور انتخاب کنید و دکمهٔ روشن/خاموش را بزنید؛ از آیکن نوار بالای مک هم می‌شود.
@@ -15,17 +17,21 @@
 
 ## دانلود
 
-[آخرین نسخه را از اینجا بگیرید](https://github.com/Saber88607/Separ/releases/latest) و `Separ.app` را به پوشهٔ Applications ببرید. برنامه نزد اپل تأیید نشده است؛ بار اول باید یک بار بازش کنید و بعد در System Settings ← Privacy & Security گزینهٔ **Open Anyway** را بزنید.
+[آخرین نسخه را از اینجا بگیرید](https://github.com/Saber88607/Separ/releases/latest)، بازش کنید و آیکن Separ را روی پوشهٔ Applications بکشید. برنامه نزد اپل تأیید نشده است؛ بار اول یک بار بازش کنید و بعد در تنظیمات مک، بخش Privacy & Security، گزینهٔ **Open Anyway** را بزنید.
 
 ## ساخت
 
 به Command Line Tools اپل نیاز دارد.
+
+</div>
 
 ```bash
 ./scripts/build-app.sh   # خروجی: build/Separ.app
 swift test               # تنظیمات شبکه را تغییر نمی‌دهد
 SEPAR_TEST_SERVERS="tls://94.140.14.14" swift test   # تست با سرور واقعی
 ```
+
+<div dir="rtl">
 
 ## محدودیت‌ها
 
@@ -42,12 +48,14 @@ macOS در تنظیمات معمولی DNS فقط IP می‌پذیرد. برای
 
 MIT
 
+</div>
+
 ---
 
 ## English
 
 Separ is a small open-source DNS switcher for macOS 13 and later. Pick a server and press the power button, in the window or from the menu bar. It accepts plain IPs, DoH (`https://…`) and DoT (`tls://…`). Closing the window keeps it in the menu bar; quitting restores your previous DNS. Switch between Persian and English from the globe button or the menu bar menu.
 
-[Download the latest release](https://github.com/Saber88607/Separ/releases/latest). It is not notarized by Apple: open it once, then choose **Open Anyway** in System Settings → Privacy & Security.
+[Download the latest release](https://github.com/Saber88607/Separ/releases/latest) and drag Separ onto Applications. It is not notarized by Apple: open it once, then choose **Open Anyway** in System Settings → Privacy & Security.
 
 Build with `./scripts/build-app.sh`, test with `swift test` (it never changes your network settings). MIT licensed.
